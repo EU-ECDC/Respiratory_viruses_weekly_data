@@ -1,4 +1,5 @@
 survtype,datasource,countryname,yearweek,pathogen,indicator,age,value,detectableprevalence
+SARS-CoV-2 variant,GISAID,Austria,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Austria,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Austria,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Austria,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -230,6 +231,7 @@ SARS-CoV-2 variant,GISAID,Austria,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Austria,2022-W27,SARS-CoV-2,2-week count of sequences,total,11253,≤1%
 SARS-CoV-2 variant,GISAID,Austria,2022-W26,SARS-CoV-2,2-week count of sequences,total,12605,≤1%
 SARS-CoV-2 variant,GISAID,Austria,2022-W25,SARS-CoV-2,2-week count of sequences,total,6299,≤1%
+SARS-CoV-2 variant,GISAID,Belgium,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Belgium,2026-W47,SARS-CoV-2,2-week count of sequences,total,1,>15%
 SARS-CoV-2 variant,GISAID,Belgium,2026-W46,SARS-CoV-2,2-week count of sequences,total,10,>15%
 SARS-CoV-2 variant,GISAID,Belgium,2026-W45,SARS-CoV-2,2-week count of sequences,total,19,>15%
@@ -461,6 +463,7 @@ SARS-CoV-2 variant,GISAID,Belgium,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Belgium,2022-W27,SARS-CoV-2,2-week count of sequences,total,3728,≤1%
 SARS-CoV-2 variant,GISAID,Belgium,2022-W26,SARS-CoV-2,2-week count of sequences,total,4052,≤1%
 SARS-CoV-2 variant,GISAID,Belgium,2022-W25,SARS-CoV-2,2-week count of sequences,total,2263,≤1%
+SARS-CoV-2 variant,GISAID,Bulgaria,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Bulgaria,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Bulgaria,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Bulgaria,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -692,6 +695,7 @@ SARS-CoV-2 variant,GISAID,Bulgaria,2022-W28,SARS-CoV-2,2-week count of sequences
 SARS-CoV-2 variant,GISAID,Bulgaria,2022-W27,SARS-CoV-2,2-week count of sequences,total,77,>5% to 10%
 SARS-CoV-2 variant,GISAID,Bulgaria,2022-W26,SARS-CoV-2,2-week count of sequences,total,56,>10% to 15%
 SARS-CoV-2 variant,GISAID,Bulgaria,2022-W25,SARS-CoV-2,2-week count of sequences,total,34,>15%
+SARS-CoV-2 variant,GISAID,Croatia,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Croatia,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Croatia,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Croatia,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -923,6 +927,7 @@ SARS-CoV-2 variant,GISAID,Croatia,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Croatia,2022-W27,SARS-CoV-2,2-week count of sequences,total,785,≤1%
 SARS-CoV-2 variant,GISAID,Croatia,2022-W26,SARS-CoV-2,2-week count of sequences,total,585,>1% to 2.5%
 SARS-CoV-2 variant,GISAID,Croatia,2022-W25,SARS-CoV-2,2-week count of sequences,total,188,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,Cyprus,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Cyprus,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Cyprus,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Cyprus,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -1154,9 +1159,10 @@ SARS-CoV-2 variant,GISAID,Cyprus,2022-W28,SARS-CoV-2,2-week count of sequences,t
 SARS-CoV-2 variant,GISAID,Cyprus,2022-W27,SARS-CoV-2,2-week count of sequences,total,174,>2.5% to 5%
 SARS-CoV-2 variant,GISAID,Cyprus,2022-W26,SARS-CoV-2,2-week count of sequences,total,152,>2.5% to 5%
 SARS-CoV-2 variant,GISAID,Cyprus,2022-W25,SARS-CoV-2,2-week count of sequences,total,81,>5% to 10%
-SARS-CoV-2 variant,GISAID,Czechia,2026-W47,SARS-CoV-2,2-week count of sequences,total,6,>15%
-SARS-CoV-2 variant,GISAID,Czechia,2026-W46,SARS-CoV-2,2-week count of sequences,total,9,>15%
-SARS-CoV-2 variant,GISAID,Czechia,2026-W45,SARS-CoV-2,2-week count of sequences,total,14,>15%
+SARS-CoV-2 variant,GISAID,Czechia,2026-W48,SARS-CoV-2,2-week count of sequences,total,32,>15%
+SARS-CoV-2 variant,GISAID,Czechia,2026-W47,SARS-CoV-2,2-week count of sequences,total,33,>15%
+SARS-CoV-2 variant,GISAID,Czechia,2026-W46,SARS-CoV-2,2-week count of sequences,total,24,>15%
+SARS-CoV-2 variant,GISAID,Czechia,2026-W45,SARS-CoV-2,2-week count of sequences,total,17,>15%
 SARS-CoV-2 variant,GISAID,Czechia,2026-W44,SARS-CoV-2,2-week count of sequences,total,16,>15%
 SARS-CoV-2 variant,GISAID,Czechia,2026-W43,SARS-CoV-2,2-week count of sequences,total,8,>15%
 SARS-CoV-2 variant,GISAID,Czechia,2026-W42,SARS-CoV-2,2-week count of sequences,total,10,>15%
@@ -1385,6 +1391,7 @@ SARS-CoV-2 variant,GISAID,Czechia,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Czechia,2022-W27,SARS-CoV-2,2-week count of sequences,total,912,≤1%
 SARS-CoV-2 variant,GISAID,Czechia,2022-W26,SARS-CoV-2,2-week count of sequences,total,1120,≤1%
 SARS-CoV-2 variant,GISAID,Czechia,2022-W25,SARS-CoV-2,2-week count of sequences,total,581,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Denmark,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Denmark,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Denmark,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Denmark,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -1616,6 +1623,7 @@ SARS-CoV-2 variant,GISAID,Denmark,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Denmark,2022-W27,SARS-CoV-2,2-week count of sequences,total,8493,≤1%
 SARS-CoV-2 variant,GISAID,Denmark,2022-W26,SARS-CoV-2,2-week count of sequences,total,9068,≤1%
 SARS-CoV-2 variant,GISAID,Denmark,2022-W25,SARS-CoV-2,2-week count of sequences,total,4754,≤1%
+SARS-CoV-2 variant,GISAID,Estonia,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Estonia,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Estonia,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Estonia,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -1847,6 +1855,7 @@ SARS-CoV-2 variant,GISAID,Estonia,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Estonia,2022-W27,SARS-CoV-2,2-week count of sequences,total,165,>2.5% to 5%
 SARS-CoV-2 variant,GISAID,Estonia,2022-W26,SARS-CoV-2,2-week count of sequences,total,129,>2.5% to 5%
 SARS-CoV-2 variant,GISAID,Estonia,2022-W25,SARS-CoV-2,2-week count of sequences,total,46,>10% to 15%
+SARS-CoV-2 variant,GISAID,Finland,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Finland,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Finland,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Finland,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -2078,25 +2087,26 @@ SARS-CoV-2 variant,GISAID,Finland,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Finland,2022-W27,SARS-CoV-2,2-week count of sequences,total,779,≤1%
 SARS-CoV-2 variant,GISAID,Finland,2022-W26,SARS-CoV-2,2-week count of sequences,total,767,≤1%
 SARS-CoV-2 variant,GISAID,Finland,2022-W25,SARS-CoV-2,2-week count of sequences,total,398,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,France,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
-SARS-CoV-2 variant,GISAID,France,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
-SARS-CoV-2 variant,GISAID,France,2026-W45,SARS-CoV-2,2-week count of sequences,total,18,>15%
-SARS-CoV-2 variant,GISAID,France,2026-W44,SARS-CoV-2,2-week count of sequences,total,83,>5% to 10%
-SARS-CoV-2 variant,GISAID,France,2026-W43,SARS-CoV-2,2-week count of sequences,total,172,>2.5% to 5%
-SARS-CoV-2 variant,GISAID,France,2026-W42,SARS-CoV-2,2-week count of sequences,total,218,>2.5% to 5%
-SARS-CoV-2 variant,GISAID,France,2026-W41,SARS-CoV-2,2-week count of sequences,total,260,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,France,2026-W40,SARS-CoV-2,2-week count of sequences,total,242,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,France,2026-W39,SARS-CoV-2,2-week count of sequences,total,163,>2.5% to 5%
-SARS-CoV-2 variant,GISAID,France,2026-W38,SARS-CoV-2,2-week count of sequences,total,117,>5% to 10%
-SARS-CoV-2 variant,GISAID,France,2026-W37,SARS-CoV-2,2-week count of sequences,total,97,>5% to 10%
-SARS-CoV-2 variant,GISAID,France,2026-W36,SARS-CoV-2,2-week count of sequences,total,73,>5% to 10%
-SARS-CoV-2 variant,GISAID,France,2026-W35,SARS-CoV-2,2-week count of sequences,total,44,>10% to 15%
-SARS-CoV-2 variant,GISAID,France,2026-W34,SARS-CoV-2,2-week count of sequences,total,31,>15%
-SARS-CoV-2 variant,GISAID,France,2026-W33,SARS-CoV-2,2-week count of sequences,total,23,>15%
-SARS-CoV-2 variant,GISAID,France,2026-W32,SARS-CoV-2,2-week count of sequences,total,21,>15%
+SARS-CoV-2 variant,GISAID,France,2026-W48,SARS-CoV-2,2-week count of sequences,total,69,>5% to 10%
+SARS-CoV-2 variant,GISAID,France,2026-W47,SARS-CoV-2,2-week count of sequences,total,141,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,France,2026-W46,SARS-CoV-2,2-week count of sequences,total,158,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,France,2026-W45,SARS-CoV-2,2-week count of sequences,total,173,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,France,2026-W44,SARS-CoV-2,2-week count of sequences,total,250,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,France,2026-W43,SARS-CoV-2,2-week count of sequences,total,333,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,France,2026-W42,SARS-CoV-2,2-week count of sequences,total,322,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,France,2026-W41,SARS-CoV-2,2-week count of sequences,total,319,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,France,2026-W40,SARS-CoV-2,2-week count of sequences,total,285,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,France,2026-W39,SARS-CoV-2,2-week count of sequences,total,215,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,France,2026-W38,SARS-CoV-2,2-week count of sequences,total,163,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,France,2026-W37,SARS-CoV-2,2-week count of sequences,total,119,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,France,2026-W36,SARS-CoV-2,2-week count of sequences,total,90,>5% to 10%
+SARS-CoV-2 variant,GISAID,France,2026-W35,SARS-CoV-2,2-week count of sequences,total,63,>5% to 10%
+SARS-CoV-2 variant,GISAID,France,2026-W34,SARS-CoV-2,2-week count of sequences,total,48,>10% to 15%
+SARS-CoV-2 variant,GISAID,France,2026-W33,SARS-CoV-2,2-week count of sequences,total,35,>15%
+SARS-CoV-2 variant,GISAID,France,2026-W32,SARS-CoV-2,2-week count of sequences,total,24,>15%
 SARS-CoV-2 variant,GISAID,France,2026-W31,SARS-CoV-2,2-week count of sequences,total,12,>15%
-SARS-CoV-2 variant,GISAID,France,2026-W30,SARS-CoV-2,2-week count of sequences,total,7,>15%
-SARS-CoV-2 variant,GISAID,France,2026-W29,SARS-CoV-2,2-week count of sequences,total,9,>15%
+SARS-CoV-2 variant,GISAID,France,2026-W30,SARS-CoV-2,2-week count of sequences,total,9,>15%
+SARS-CoV-2 variant,GISAID,France,2026-W29,SARS-CoV-2,2-week count of sequences,total,11,>15%
 SARS-CoV-2 variant,GISAID,France,2026-W28,SARS-CoV-2,2-week count of sequences,total,12,>15%
 SARS-CoV-2 variant,GISAID,France,2026-W27,SARS-CoV-2,2-week count of sequences,total,9,>15%
 SARS-CoV-2 variant,GISAID,France,2026-W26,SARS-CoV-2,2-week count of sequences,total,6,>15%
@@ -2309,11 +2319,12 @@ SARS-CoV-2 variant,GISAID,France,2022-W28,SARS-CoV-2,2-week count of sequences,t
 SARS-CoV-2 variant,GISAID,France,2022-W27,SARS-CoV-2,2-week count of sequences,total,15379,≤1%
 SARS-CoV-2 variant,GISAID,France,2022-W26,SARS-CoV-2,2-week count of sequences,total,15237,≤1%
 SARS-CoV-2 variant,GISAID,France,2022-W25,SARS-CoV-2,2-week count of sequences,total,6558,≤1%
-SARS-CoV-2 variant,GISAID,Germany,2026-W47,SARS-CoV-2,2-week count of sequences,total,12,>15%
-SARS-CoV-2 variant,GISAID,Germany,2026-W46,SARS-CoV-2,2-week count of sequences,total,45,>10% to 15%
-SARS-CoV-2 variant,GISAID,Germany,2026-W45,SARS-CoV-2,2-week count of sequences,total,61,>5% to 10%
-SARS-CoV-2 variant,GISAID,Germany,2026-W44,SARS-CoV-2,2-week count of sequences,total,47,>10% to 15%
-SARS-CoV-2 variant,GISAID,Germany,2026-W43,SARS-CoV-2,2-week count of sequences,total,61,>5% to 10%
+SARS-CoV-2 variant,GISAID,Germany,2026-W48,SARS-CoV-2,2-week count of sequences,total,12,>15%
+SARS-CoV-2 variant,GISAID,Germany,2026-W47,SARS-CoV-2,2-week count of sequences,total,51,>10% to 15%
+SARS-CoV-2 variant,GISAID,Germany,2026-W46,SARS-CoV-2,2-week count of sequences,total,88,>5% to 10%
+SARS-CoV-2 variant,GISAID,Germany,2026-W45,SARS-CoV-2,2-week count of sequences,total,92,>5% to 10%
+SARS-CoV-2 variant,GISAID,Germany,2026-W44,SARS-CoV-2,2-week count of sequences,total,71,>5% to 10%
+SARS-CoV-2 variant,GISAID,Germany,2026-W43,SARS-CoV-2,2-week count of sequences,total,70,>5% to 10%
 SARS-CoV-2 variant,GISAID,Germany,2026-W42,SARS-CoV-2,2-week count of sequences,total,79,>5% to 10%
 SARS-CoV-2 variant,GISAID,Germany,2026-W41,SARS-CoV-2,2-week count of sequences,total,70,>5% to 10%
 SARS-CoV-2 variant,GISAID,Germany,2026-W40,SARS-CoV-2,2-week count of sequences,total,61,>5% to 10%
@@ -2540,6 +2551,7 @@ SARS-CoV-2 variant,GISAID,Germany,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Germany,2022-W27,SARS-CoV-2,2-week count of sequences,total,20966,≤1%
 SARS-CoV-2 variant,GISAID,Germany,2022-W26,SARS-CoV-2,2-week count of sequences,total,27545,≤1%
 SARS-CoV-2 variant,GISAID,Germany,2022-W25,SARS-CoV-2,2-week count of sequences,total,14957,≤1%
+SARS-CoV-2 variant,GISAID,Greece,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Greece,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Greece,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Greece,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -2771,6 +2783,7 @@ SARS-CoV-2 variant,GISAID,Greece,2022-W28,SARS-CoV-2,2-week count of sequences,t
 SARS-CoV-2 variant,GISAID,Greece,2022-W27,SARS-CoV-2,2-week count of sequences,total,704,≤1%
 SARS-CoV-2 variant,GISAID,Greece,2022-W26,SARS-CoV-2,2-week count of sequences,total,775,≤1%
 SARS-CoV-2 variant,GISAID,Greece,2022-W25,SARS-CoV-2,2-week count of sequences,total,419,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Hungary,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Hungary,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Hungary,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Hungary,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -3002,6 +3015,7 @@ SARS-CoV-2 variant,GISAID,Hungary,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Hungary,2022-W27,SARS-CoV-2,2-week count of sequences,total,16,>15%
 SARS-CoV-2 variant,GISAID,Hungary,2022-W26,SARS-CoV-2,2-week count of sequences,total,15,>15%
 SARS-CoV-2 variant,GISAID,Hungary,2022-W25,SARS-CoV-2,2-week count of sequences,total,9,>15%
+SARS-CoV-2 variant,GISAID,Iceland,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Iceland,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Iceland,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Iceland,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -3233,10 +3247,11 @@ SARS-CoV-2 variant,GISAID,Iceland,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Iceland,2022-W27,SARS-CoV-2,2-week count of sequences,total,104,>5% to 10%
 SARS-CoV-2 variant,GISAID,Iceland,2022-W26,SARS-CoV-2,2-week count of sequences,total,136,>2.5% to 5%
 SARS-CoV-2 variant,GISAID,Iceland,2022-W25,SARS-CoV-2,2-week count of sequences,total,85,>5% to 10%
-SARS-CoV-2 variant,GISAID,Ireland,2026-W47,SARS-CoV-2,2-week count of sequences,total,5,>15%
-SARS-CoV-2 variant,GISAID,Ireland,2026-W46,SARS-CoV-2,2-week count of sequences,total,21,>15%
-SARS-CoV-2 variant,GISAID,Ireland,2026-W45,SARS-CoV-2,2-week count of sequences,total,53,>10% to 15%
-SARS-CoV-2 variant,GISAID,Ireland,2026-W44,SARS-CoV-2,2-week count of sequences,total,75,>5% to 10%
+SARS-CoV-2 variant,GISAID,Ireland,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
+SARS-CoV-2 variant,GISAID,Ireland,2026-W47,SARS-CoV-2,2-week count of sequences,total,13,>15%
+SARS-CoV-2 variant,GISAID,Ireland,2026-W46,SARS-CoV-2,2-week count of sequences,total,34,>15%
+SARS-CoV-2 variant,GISAID,Ireland,2026-W45,SARS-CoV-2,2-week count of sequences,total,59,>5% to 10%
+SARS-CoV-2 variant,GISAID,Ireland,2026-W44,SARS-CoV-2,2-week count of sequences,total,76,>5% to 10%
 SARS-CoV-2 variant,GISAID,Ireland,2026-W43,SARS-CoV-2,2-week count of sequences,total,64,>5% to 10%
 SARS-CoV-2 variant,GISAID,Ireland,2026-W42,SARS-CoV-2,2-week count of sequences,total,70,>5% to 10%
 SARS-CoV-2 variant,GISAID,Ireland,2026-W41,SARS-CoV-2,2-week count of sequences,total,103,>5% to 10%
@@ -3464,17 +3479,18 @@ SARS-CoV-2 variant,GISAID,Ireland,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Ireland,2022-W27,SARS-CoV-2,2-week count of sequences,total,2616,≤1%
 SARS-CoV-2 variant,GISAID,Ireland,2022-W26,SARS-CoV-2,2-week count of sequences,total,3474,≤1%
 SARS-CoV-2 variant,GISAID,Ireland,2022-W25,SARS-CoV-2,2-week count of sequences,total,2158,≤1%
-SARS-CoV-2 variant,GISAID,Italy,2026-W47,SARS-CoV-2,2-week count of sequences,total,17,>15%
-SARS-CoV-2 variant,GISAID,Italy,2026-W46,SARS-CoV-2,2-week count of sequences,total,19,>15%
-SARS-CoV-2 variant,GISAID,Italy,2026-W45,SARS-CoV-2,2-week count of sequences,total,20,>15%
-SARS-CoV-2 variant,GISAID,Italy,2026-W44,SARS-CoV-2,2-week count of sequences,total,16,>15%
-SARS-CoV-2 variant,GISAID,Italy,2026-W43,SARS-CoV-2,2-week count of sequences,total,13,>15%
-SARS-CoV-2 variant,GISAID,Italy,2026-W42,SARS-CoV-2,2-week count of sequences,total,23,>15%
-SARS-CoV-2 variant,GISAID,Italy,2026-W41,SARS-CoV-2,2-week count of sequences,total,38,>10% to 15%
-SARS-CoV-2 variant,GISAID,Italy,2026-W40,SARS-CoV-2,2-week count of sequences,total,35,>15%
-SARS-CoV-2 variant,GISAID,Italy,2026-W39,SARS-CoV-2,2-week count of sequences,total,35,>15%
-SARS-CoV-2 variant,GISAID,Italy,2026-W38,SARS-CoV-2,2-week count of sequences,total,32,>15%
-SARS-CoV-2 variant,GISAID,Italy,2026-W37,SARS-CoV-2,2-week count of sequences,total,21,>15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W48,SARS-CoV-2,2-week count of sequences,total,46,>10% to 15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W47,SARS-CoV-2,2-week count of sequences,total,52,>10% to 15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W46,SARS-CoV-2,2-week count of sequences,total,38,>10% to 15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W45,SARS-CoV-2,2-week count of sequences,total,26,>15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W44,SARS-CoV-2,2-week count of sequences,total,21,>15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W43,SARS-CoV-2,2-week count of sequences,total,18,>15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W42,SARS-CoV-2,2-week count of sequences,total,26,>15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W41,SARS-CoV-2,2-week count of sequences,total,40,>10% to 15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W40,SARS-CoV-2,2-week count of sequences,total,38,>10% to 15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W39,SARS-CoV-2,2-week count of sequences,total,37,>10% to 15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W38,SARS-CoV-2,2-week count of sequences,total,33,>15%
+SARS-CoV-2 variant,GISAID,Italy,2026-W37,SARS-CoV-2,2-week count of sequences,total,22,>15%
 SARS-CoV-2 variant,GISAID,Italy,2026-W36,SARS-CoV-2,2-week count of sequences,total,16,>15%
 SARS-CoV-2 variant,GISAID,Italy,2026-W35,SARS-CoV-2,2-week count of sequences,total,10,>15%
 SARS-CoV-2 variant,GISAID,Italy,2026-W34,SARS-CoV-2,2-week count of sequences,total,7,>15%
@@ -3695,6 +3711,7 @@ SARS-CoV-2 variant,GISAID,Italy,2022-W28,SARS-CoV-2,2-week count of sequences,to
 SARS-CoV-2 variant,GISAID,Italy,2022-W27,SARS-CoV-2,2-week count of sequences,total,3877,≤1%
 SARS-CoV-2 variant,GISAID,Italy,2022-W26,SARS-CoV-2,2-week count of sequences,total,2409,≤1%
 SARS-CoV-2 variant,GISAID,Italy,2022-W25,SARS-CoV-2,2-week count of sequences,total,1102,≤1%
+SARS-CoV-2 variant,GISAID,Latvia,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Latvia,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Latvia,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Latvia,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -3926,6 +3943,7 @@ SARS-CoV-2 variant,GISAID,Latvia,2022-W28,SARS-CoV-2,2-week count of sequences,t
 SARS-CoV-2 variant,GISAID,Latvia,2022-W27,SARS-CoV-2,2-week count of sequences,total,183,>2.5% to 5%
 SARS-CoV-2 variant,GISAID,Latvia,2022-W26,SARS-CoV-2,2-week count of sequences,total,97,>5% to 10%
 SARS-CoV-2 variant,GISAID,Latvia,2022-W25,SARS-CoV-2,2-week count of sequences,total,45,>10% to 15%
+SARS-CoV-2 variant,GISAID,Liechtenstein,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Liechtenstein,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Liechtenstein,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Liechtenstein,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -4157,6 +4175,7 @@ SARS-CoV-2 variant,GISAID,Liechtenstein,2022-W28,SARS-CoV-2,2-week count of sequ
 SARS-CoV-2 variant,GISAID,Liechtenstein,2022-W27,SARS-CoV-2,2-week count of sequences,total,38,>10% to 15%
 SARS-CoV-2 variant,GISAID,Liechtenstein,2022-W26,SARS-CoV-2,2-week count of sequences,total,34,>15%
 SARS-CoV-2 variant,GISAID,Liechtenstein,2022-W25,SARS-CoV-2,2-week count of sequences,total,11,>15%
+SARS-CoV-2 variant,GISAID,Lithuania,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Lithuania,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Lithuania,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Lithuania,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -4388,6 +4407,7 @@ SARS-CoV-2 variant,GISAID,Lithuania,2022-W28,SARS-CoV-2,2-week count of sequence
 SARS-CoV-2 variant,GISAID,Lithuania,2022-W27,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Lithuania,2022-W26,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Lithuania,2022-W25,SARS-CoV-2,2-week count of sequences,total,0,No data
+SARS-CoV-2 variant,GISAID,Luxembourg,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Luxembourg,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Luxembourg,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Luxembourg,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -4619,6 +4639,7 @@ SARS-CoV-2 variant,GISAID,Luxembourg,2022-W28,SARS-CoV-2,2-week count of sequenc
 SARS-CoV-2 variant,GISAID,Luxembourg,2022-W27,SARS-CoV-2,2-week count of sequences,total,1312,≤1%
 SARS-CoV-2 variant,GISAID,Luxembourg,2022-W26,SARS-CoV-2,2-week count of sequences,total,1311,≤1%
 SARS-CoV-2 variant,GISAID,Luxembourg,2022-W25,SARS-CoV-2,2-week count of sequences,total,623,≤1%
+SARS-CoV-2 variant,TESSy,Malta,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,TESSy,Malta,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,TESSy,Malta,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,TESSy,Malta,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -4850,21 +4871,22 @@ SARS-CoV-2 variant,TESSy,Malta,2022-W28,SARS-CoV-2,2-week count of sequences,tot
 SARS-CoV-2 variant,TESSy,Malta,2022-W27,SARS-CoV-2,2-week count of sequences,total,731,≤1%
 SARS-CoV-2 variant,TESSy,Malta,2022-W26,SARS-CoV-2,2-week count of sequences,total,1091,≤1%
 SARS-CoV-2 variant,TESSy,Malta,2022-W25,SARS-CoV-2,2-week count of sequences,total,419,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W47,SARS-CoV-2,2-week count of sequences,total,12,>15%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W46,SARS-CoV-2,2-week count of sequences,total,24,>15%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W45,SARS-CoV-2,2-week count of sequences,total,21,>15%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W44,SARS-CoV-2,2-week count of sequences,total,31,>15%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W43,SARS-CoV-2,2-week count of sequences,total,80,>5% to 10%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W42,SARS-CoV-2,2-week count of sequences,total,112,>5% to 10%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W41,SARS-CoV-2,2-week count of sequences,total,93,>5% to 10%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W40,SARS-CoV-2,2-week count of sequences,total,79,>5% to 10%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W39,SARS-CoV-2,2-week count of sequences,total,61,>5% to 10%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W38,SARS-CoV-2,2-week count of sequences,total,42,>10% to 15%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W48,SARS-CoV-2,2-week count of sequences,total,23,>15%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W47,SARS-CoV-2,2-week count of sequences,total,70,>5% to 10%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W46,SARS-CoV-2,2-week count of sequences,total,138,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W45,SARS-CoV-2,2-week count of sequences,total,155,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W44,SARS-CoV-2,2-week count of sequences,total,129,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W43,SARS-CoV-2,2-week count of sequences,total,133,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W42,SARS-CoV-2,2-week count of sequences,total,124,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W41,SARS-CoV-2,2-week count of sequences,total,94,>5% to 10%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W40,SARS-CoV-2,2-week count of sequences,total,80,>5% to 10%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W39,SARS-CoV-2,2-week count of sequences,total,63,>5% to 10%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W38,SARS-CoV-2,2-week count of sequences,total,43,>10% to 15%
 SARS-CoV-2 variant,GISAID,Netherlands,2026-W37,SARS-CoV-2,2-week count of sequences,total,40,>10% to 15%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W36,SARS-CoV-2,2-week count of sequences,total,34,>15%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W35,SARS-CoV-2,2-week count of sequences,total,24,>15%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W34,SARS-CoV-2,2-week count of sequences,total,15,>15%
-SARS-CoV-2 variant,GISAID,Netherlands,2026-W33,SARS-CoV-2,2-week count of sequences,total,10,>15%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W36,SARS-CoV-2,2-week count of sequences,total,35,>15%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W35,SARS-CoV-2,2-week count of sequences,total,30,>15%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W34,SARS-CoV-2,2-week count of sequences,total,25,>15%
+SARS-CoV-2 variant,GISAID,Netherlands,2026-W33,SARS-CoV-2,2-week count of sequences,total,15,>15%
 SARS-CoV-2 variant,GISAID,Netherlands,2026-W32,SARS-CoV-2,2-week count of sequences,total,9,>15%
 SARS-CoV-2 variant,GISAID,Netherlands,2026-W31,SARS-CoV-2,2-week count of sequences,total,6,>15%
 SARS-CoV-2 variant,GISAID,Netherlands,2026-W30,SARS-CoV-2,2-week count of sequences,total,6,>15%
@@ -5081,6 +5103,7 @@ SARS-CoV-2 variant,GISAID,Netherlands,2022-W28,SARS-CoV-2,2-week count of sequen
 SARS-CoV-2 variant,GISAID,Netherlands,2022-W27,SARS-CoV-2,2-week count of sequences,total,2843,≤1%
 SARS-CoV-2 variant,GISAID,Netherlands,2022-W26,SARS-CoV-2,2-week count of sequences,total,2889,≤1%
 SARS-CoV-2 variant,GISAID,Netherlands,2022-W25,SARS-CoV-2,2-week count of sequences,total,1417,≤1%
+SARS-CoV-2 variant,GISAID,Norway,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Norway,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Norway,2026-W46,SARS-CoV-2,2-week count of sequences,total,11,>15%
 SARS-CoV-2 variant,GISAID,Norway,2026-W45,SARS-CoV-2,2-week count of sequences,total,44,>10% to 15%
@@ -5312,6 +5335,7 @@ SARS-CoV-2 variant,GISAID,Norway,2022-W28,SARS-CoV-2,2-week count of sequences,t
 SARS-CoV-2 variant,GISAID,Norway,2022-W27,SARS-CoV-2,2-week count of sequences,total,580,>1% to 2.5%
 SARS-CoV-2 variant,GISAID,Norway,2022-W26,SARS-CoV-2,2-week count of sequences,total,1062,≤1%
 SARS-CoV-2 variant,GISAID,Norway,2022-W25,SARS-CoV-2,2-week count of sequences,total,688,≤1%
+SARS-CoV-2 variant,GISAID,Poland,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Poland,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Poland,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Poland,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -5543,32 +5567,33 @@ SARS-CoV-2 variant,GISAID,Poland,2022-W28,SARS-CoV-2,2-week count of sequences,t
 SARS-CoV-2 variant,GISAID,Poland,2022-W27,SARS-CoV-2,2-week count of sequences,total,221,>2.5% to 5%
 SARS-CoV-2 variant,GISAID,Poland,2022-W26,SARS-CoV-2,2-week count of sequences,total,173,>2.5% to 5%
 SARS-CoV-2 variant,GISAID,Poland,2022-W25,SARS-CoV-2,2-week count of sequences,total,99,>5% to 10%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Portugal,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Portugal,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Portugal,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Portugal,2026-W44,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Portugal,2026-W43,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Portugal,2026-W42,SARS-CoV-2,2-week count of sequences,total,3,>15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W41,SARS-CoV-2,2-week count of sequences,total,18,>15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W40,SARS-CoV-2,2-week count of sequences,total,41,>10% to 15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W39,SARS-CoV-2,2-week count of sequences,total,53,>10% to 15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W38,SARS-CoV-2,2-week count of sequences,total,45,>10% to 15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W37,SARS-CoV-2,2-week count of sequences,total,39,>10% to 15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W36,SARS-CoV-2,2-week count of sequences,total,43,>10% to 15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W35,SARS-CoV-2,2-week count of sequences,total,43,>10% to 15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W34,SARS-CoV-2,2-week count of sequences,total,43,>10% to 15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W33,SARS-CoV-2,2-week count of sequences,total,37,>10% to 15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W32,SARS-CoV-2,2-week count of sequences,total,21,>15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W31,SARS-CoV-2,2-week count of sequences,total,16,>15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W41,SARS-CoV-2,2-week count of sequences,total,29,>15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W40,SARS-CoV-2,2-week count of sequences,total,66,>5% to 10%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W39,SARS-CoV-2,2-week count of sequences,total,75,>5% to 10%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W38,SARS-CoV-2,2-week count of sequences,total,58,>5% to 10%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W37,SARS-CoV-2,2-week count of sequences,total,59,>5% to 10%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W36,SARS-CoV-2,2-week count of sequences,total,61,>5% to 10%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W35,SARS-CoV-2,2-week count of sequences,total,48,>10% to 15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W34,SARS-CoV-2,2-week count of sequences,total,45,>10% to 15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W33,SARS-CoV-2,2-week count of sequences,total,39,>10% to 15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W32,SARS-CoV-2,2-week count of sequences,total,24,>15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W31,SARS-CoV-2,2-week count of sequences,total,17,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W30,SARS-CoV-2,2-week count of sequences,total,16,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W29,SARS-CoV-2,2-week count of sequences,total,11,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W28,SARS-CoV-2,2-week count of sequences,total,7,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W27,SARS-CoV-2,2-week count of sequences,total,7,>15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W26,SARS-CoV-2,2-week count of sequences,total,10,>15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W25,SARS-CoV-2,2-week count of sequences,total,10,>15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W26,SARS-CoV-2,2-week count of sequences,total,11,>15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W25,SARS-CoV-2,2-week count of sequences,total,11,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W24,SARS-CoV-2,2-week count of sequences,total,6,>15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W23,SARS-CoV-2,2-week count of sequences,total,2,>15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W22,SARS-CoV-2,2-week count of sequences,total,3,>15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W23,SARS-CoV-2,2-week count of sequences,total,3,>15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W22,SARS-CoV-2,2-week count of sequences,total,4,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W21,SARS-CoV-2,2-week count of sequences,total,8,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W20,SARS-CoV-2,2-week count of sequences,total,6,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W19,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -5587,8 +5612,8 @@ SARS-CoV-2 variant,GISAID,Portugal,2026-W07,SARS-CoV-2,2-week count of sequences
 SARS-CoV-2 variant,GISAID,Portugal,2026-W06,SARS-CoV-2,2-week count of sequences,total,1,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W05,SARS-CoV-2,2-week count of sequences,total,2,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W04,SARS-CoV-2,2-week count of sequences,total,3,>15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W03,SARS-CoV-2,2-week count of sequences,total,6,>15%
-SARS-CoV-2 variant,GISAID,Portugal,2026-W02,SARS-CoV-2,2-week count of sequences,total,4,>15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W03,SARS-CoV-2,2-week count of sequences,total,7,>15%
+SARS-CoV-2 variant,GISAID,Portugal,2026-W02,SARS-CoV-2,2-week count of sequences,total,5,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2026-W01,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Portugal,2025-W52,SARS-CoV-2,2-week count of sequences,total,2,>15%
 SARS-CoV-2 variant,GISAID,Portugal,2025-W51,SARS-CoV-2,2-week count of sequences,total,5,>15%
@@ -5774,6 +5799,7 @@ SARS-CoV-2 variant,GISAID,Portugal,2022-W28,SARS-CoV-2,2-week count of sequences
 SARS-CoV-2 variant,GISAID,Portugal,2022-W27,SARS-CoV-2,2-week count of sequences,total,1097,≤1%
 SARS-CoV-2 variant,GISAID,Portugal,2022-W26,SARS-CoV-2,2-week count of sequences,total,1225,≤1%
 SARS-CoV-2 variant,GISAID,Portugal,2022-W25,SARS-CoV-2,2-week count of sequences,total,529,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Romania,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Romania,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Romania,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Romania,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -6005,12 +6031,13 @@ SARS-CoV-2 variant,GISAID,Romania,2022-W28,SARS-CoV-2,2-week count of sequences,
 SARS-CoV-2 variant,GISAID,Romania,2022-W27,SARS-CoV-2,2-week count of sequences,total,224,>2.5% to 5%
 SARS-CoV-2 variant,GISAID,Romania,2022-W26,SARS-CoV-2,2-week count of sequences,total,147,>2.5% to 5%
 SARS-CoV-2 variant,GISAID,Romania,2022-W25,SARS-CoV-2,2-week count of sequences,total,74,>5% to 10%
+SARS-CoV-2 variant,GISAID,Slovakia,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Slovakia,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Slovakia,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Slovakia,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
-SARS-CoV-2 variant,GISAID,Slovakia,2026-W44,SARS-CoV-2,2-week count of sequences,total,0,No data
-SARS-CoV-2 variant,GISAID,Slovakia,2026-W43,SARS-CoV-2,2-week count of sequences,total,0,No data
-SARS-CoV-2 variant,GISAID,Slovakia,2026-W42,SARS-CoV-2,2-week count of sequences,total,0,No data
+SARS-CoV-2 variant,GISAID,Slovakia,2026-W44,SARS-CoV-2,2-week count of sequences,total,1,>15%
+SARS-CoV-2 variant,GISAID,Slovakia,2026-W43,SARS-CoV-2,2-week count of sequences,total,3,>15%
+SARS-CoV-2 variant,GISAID,Slovakia,2026-W42,SARS-CoV-2,2-week count of sequences,total,2,>15%
 SARS-CoV-2 variant,GISAID,Slovakia,2026-W41,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Slovakia,2026-W40,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Slovakia,2026-W39,SARS-CoV-2,2-week count of sequences,total,0,No data
@@ -6236,7 +6263,8 @@ SARS-CoV-2 variant,GISAID,Slovakia,2022-W28,SARS-CoV-2,2-week count of sequences
 SARS-CoV-2 variant,GISAID,Slovakia,2022-W27,SARS-CoV-2,2-week count of sequences,total,705,≤1%
 SARS-CoV-2 variant,GISAID,Slovakia,2022-W26,SARS-CoV-2,2-week count of sequences,total,652,≤1%
 SARS-CoV-2 variant,GISAID,Slovakia,2022-W25,SARS-CoV-2,2-week count of sequences,total,272,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Slovenia,2026-W47,SARS-CoV-2,2-week count of sequences,total,14,>15%
+SARS-CoV-2 variant,GISAID,Slovenia,2026-W48,SARS-CoV-2,2-week count of sequences,total,32,>15%
+SARS-CoV-2 variant,GISAID,Slovenia,2026-W47,SARS-CoV-2,2-week count of sequences,total,28,>15%
 SARS-CoV-2 variant,GISAID,Slovenia,2026-W46,SARS-CoV-2,2-week count of sequences,total,25,>15%
 SARS-CoV-2 variant,GISAID,Slovenia,2026-W45,SARS-CoV-2,2-week count of sequences,total,17,>15%
 SARS-CoV-2 variant,GISAID,Slovenia,2026-W44,SARS-CoV-2,2-week count of sequences,total,7,>15%
@@ -6467,32 +6495,33 @@ SARS-CoV-2 variant,GISAID,Slovenia,2022-W28,SARS-CoV-2,2-week count of sequences
 SARS-CoV-2 variant,GISAID,Slovenia,2022-W27,SARS-CoV-2,2-week count of sequences,total,775,≤1%
 SARS-CoV-2 variant,GISAID,Slovenia,2022-W26,SARS-CoV-2,2-week count of sequences,total,610,≤1%
 SARS-CoV-2 variant,GISAID,Slovenia,2022-W25,SARS-CoV-2,2-week count of sequences,total,261,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W47,SARS-CoV-2,2-week count of sequences,total,79,>5% to 10%
-SARS-CoV-2 variant,GISAID,Spain,2026-W46,SARS-CoV-2,2-week count of sequences,total,123,>2.5% to 5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W45,SARS-CoV-2,2-week count of sequences,total,208,>2.5% to 5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W44,SARS-CoV-2,2-week count of sequences,total,304,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W43,SARS-CoV-2,2-week count of sequences,total,368,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W42,SARS-CoV-2,2-week count of sequences,total,413,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W41,SARS-CoV-2,2-week count of sequences,total,511,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W40,SARS-CoV-2,2-week count of sequences,total,676,≤1%
-SARS-CoV-2 variant,GISAID,Spain,2026-W39,SARS-CoV-2,2-week count of sequences,total,747,≤1%
-SARS-CoV-2 variant,GISAID,Spain,2026-W38,SARS-CoV-2,2-week count of sequences,total,679,≤1%
-SARS-CoV-2 variant,GISAID,Spain,2026-W37,SARS-CoV-2,2-week count of sequences,total,541,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W36,SARS-CoV-2,2-week count of sequences,total,445,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W35,SARS-CoV-2,2-week count of sequences,total,389,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W34,SARS-CoV-2,2-week count of sequences,total,277,>1% to 2.5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W33,SARS-CoV-2,2-week count of sequences,total,165,>2.5% to 5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W32,SARS-CoV-2,2-week count of sequences,total,123,>2.5% to 5%
-SARS-CoV-2 variant,GISAID,Spain,2026-W31,SARS-CoV-2,2-week count of sequences,total,83,>5% to 10%
+SARS-CoV-2 variant,GISAID,Spain,2026-W48,SARS-CoV-2,2-week count of sequences,total,48,>10% to 15%
+SARS-CoV-2 variant,GISAID,Spain,2026-W47,SARS-CoV-2,2-week count of sequences,total,140,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W46,SARS-CoV-2,2-week count of sequences,total,191,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W45,SARS-CoV-2,2-week count of sequences,total,242,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W44,SARS-CoV-2,2-week count of sequences,total,315,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W43,SARS-CoV-2,2-week count of sequences,total,379,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W42,SARS-CoV-2,2-week count of sequences,total,428,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W41,SARS-CoV-2,2-week count of sequences,total,544,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W40,SARS-CoV-2,2-week count of sequences,total,716,≤1%
+SARS-CoV-2 variant,GISAID,Spain,2026-W39,SARS-CoV-2,2-week count of sequences,total,772,≤1%
+SARS-CoV-2 variant,GISAID,Spain,2026-W38,SARS-CoV-2,2-week count of sequences,total,696,≤1%
+SARS-CoV-2 variant,GISAID,Spain,2026-W37,SARS-CoV-2,2-week count of sequences,total,554,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W36,SARS-CoV-2,2-week count of sequences,total,459,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W35,SARS-CoV-2,2-week count of sequences,total,403,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W34,SARS-CoV-2,2-week count of sequences,total,287,>1% to 2.5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W33,SARS-CoV-2,2-week count of sequences,total,173,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W32,SARS-CoV-2,2-week count of sequences,total,126,>2.5% to 5%
+SARS-CoV-2 variant,GISAID,Spain,2026-W31,SARS-CoV-2,2-week count of sequences,total,84,>5% to 10%
 SARS-CoV-2 variant,GISAID,Spain,2026-W30,SARS-CoV-2,2-week count of sequences,total,52,>10% to 15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W29,SARS-CoV-2,2-week count of sequences,total,42,>10% to 15%
-SARS-CoV-2 variant,GISAID,Spain,2026-W28,SARS-CoV-2,2-week count of sequences,total,38,>10% to 15%
-SARS-CoV-2 variant,GISAID,Spain,2026-W27,SARS-CoV-2,2-week count of sequences,total,32,>15%
+SARS-CoV-2 variant,GISAID,Spain,2026-W28,SARS-CoV-2,2-week count of sequences,total,39,>10% to 15%
+SARS-CoV-2 variant,GISAID,Spain,2026-W27,SARS-CoV-2,2-week count of sequences,total,33,>15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W26,SARS-CoV-2,2-week count of sequences,total,36,>15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W25,SARS-CoV-2,2-week count of sequences,total,36,>15%
-SARS-CoV-2 variant,GISAID,Spain,2026-W24,SARS-CoV-2,2-week count of sequences,total,41,>10% to 15%
-SARS-CoV-2 variant,GISAID,Spain,2026-W23,SARS-CoV-2,2-week count of sequences,total,40,>10% to 15%
-SARS-CoV-2 variant,GISAID,Spain,2026-W22,SARS-CoV-2,2-week count of sequences,total,43,>10% to 15%
+SARS-CoV-2 variant,GISAID,Spain,2026-W24,SARS-CoV-2,2-week count of sequences,total,42,>10% to 15%
+SARS-CoV-2 variant,GISAID,Spain,2026-W23,SARS-CoV-2,2-week count of sequences,total,43,>10% to 15%
+SARS-CoV-2 variant,GISAID,Spain,2026-W22,SARS-CoV-2,2-week count of sequences,total,45,>10% to 15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W21,SARS-CoV-2,2-week count of sequences,total,48,>10% to 15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W20,SARS-CoV-2,2-week count of sequences,total,62,>5% to 10%
 SARS-CoV-2 variant,GISAID,Spain,2026-W19,SARS-CoV-2,2-week count of sequences,total,64,>5% to 10%
@@ -6500,17 +6529,17 @@ SARS-CoV-2 variant,GISAID,Spain,2026-W18,SARS-CoV-2,2-week count of sequences,to
 SARS-CoV-2 variant,GISAID,Spain,2026-W17,SARS-CoV-2,2-week count of sequences,total,41,>10% to 15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W16,SARS-CoV-2,2-week count of sequences,total,43,>10% to 15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W15,SARS-CoV-2,2-week count of sequences,total,58,>5% to 10%
-SARS-CoV-2 variant,GISAID,Spain,2026-W14,SARS-CoV-2,2-week count of sequences,total,69,>5% to 10%
-SARS-CoV-2 variant,GISAID,Spain,2026-W13,SARS-CoV-2,2-week count of sequences,total,71,>5% to 10%
+SARS-CoV-2 variant,GISAID,Spain,2026-W14,SARS-CoV-2,2-week count of sequences,total,70,>5% to 10%
+SARS-CoV-2 variant,GISAID,Spain,2026-W13,SARS-CoV-2,2-week count of sequences,total,72,>5% to 10%
 SARS-CoV-2 variant,GISAID,Spain,2026-W12,SARS-CoV-2,2-week count of sequences,total,68,>5% to 10%
 SARS-CoV-2 variant,GISAID,Spain,2026-W11,SARS-CoV-2,2-week count of sequences,total,49,>10% to 15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W10,SARS-CoV-2,2-week count of sequences,total,30,>15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W09,SARS-CoV-2,2-week count of sequences,total,19,>15%
-SARS-CoV-2 variant,GISAID,Spain,2026-W08,SARS-CoV-2,2-week count of sequences,total,15,>15%
-SARS-CoV-2 variant,GISAID,Spain,2026-W07,SARS-CoV-2,2-week count of sequences,total,19,>15%
+SARS-CoV-2 variant,GISAID,Spain,2026-W08,SARS-CoV-2,2-week count of sequences,total,16,>15%
+SARS-CoV-2 variant,GISAID,Spain,2026-W07,SARS-CoV-2,2-week count of sequences,total,20,>15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W06,SARS-CoV-2,2-week count of sequences,total,17,>15%
-SARS-CoV-2 variant,GISAID,Spain,2026-W05,SARS-CoV-2,2-week count of sequences,total,19,>15%
-SARS-CoV-2 variant,GISAID,Spain,2026-W04,SARS-CoV-2,2-week count of sequences,total,36,>15%
+SARS-CoV-2 variant,GISAID,Spain,2026-W05,SARS-CoV-2,2-week count of sequences,total,21,>15%
+SARS-CoV-2 variant,GISAID,Spain,2026-W04,SARS-CoV-2,2-week count of sequences,total,38,>10% to 15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W03,SARS-CoV-2,2-week count of sequences,total,47,>10% to 15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W02,SARS-CoV-2,2-week count of sequences,total,36,>15%
 SARS-CoV-2 variant,GISAID,Spain,2026-W01,SARS-CoV-2,2-week count of sequences,total,25,>15%
@@ -6698,6 +6727,7 @@ SARS-CoV-2 variant,GISAID,Spain,2022-W28,SARS-CoV-2,2-week count of sequences,to
 SARS-CoV-2 variant,GISAID,Spain,2022-W27,SARS-CoV-2,2-week count of sequences,total,5783,≤1%
 SARS-CoV-2 variant,GISAID,Spain,2022-W26,SARS-CoV-2,2-week count of sequences,total,5340,≤1%
 SARS-CoV-2 variant,GISAID,Spain,2022-W25,SARS-CoV-2,2-week count of sequences,total,2442,≤1%
+SARS-CoV-2 variant,GISAID,Sweden,2026-W48,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Sweden,2026-W47,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Sweden,2026-W46,SARS-CoV-2,2-week count of sequences,total,0,No data
 SARS-CoV-2 variant,GISAID,Sweden,2026-W45,SARS-CoV-2,2-week count of sequences,total,0,No data
